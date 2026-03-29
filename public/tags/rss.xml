@@ -6,12 +6,20 @@
     <description>Recent content in Tags on Nerdático</description>
     <generator>Hugo</generator>
     <language>pt-br</language>
-    <lastBuildDate>Thu, 30 Oct 2025 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 10 Feb 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/tags/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+        <title>Filosofia</title>
+        <link>http://localhost:1313/tags/filosofia/</link>
+        <pubDate>Tue, 10 Feb 2026 00:00:00 +0000</pubDate>
+        <guid>http://localhost:1313/tags/filosofia/</guid>
+
+        <description></description>
+</item>
     <item>
         <title>Nerdverso</title>
         <link>http://localhost:1313/tags/nerdverso/</link>
-        <pubDate>Thu, 30 Oct 2025 00:00:00 +0000</pubDate>
+        <pubDate>Tue, 03 Feb 2026 00:00:00 +0000</pubDate>
         <guid>http://localhost:1313/tags/nerdverso/</guid>
 
         <description></description>
@@ -19,7 +27,7 @@
     <item>
         <title>Ciencia</title>
         <link>http://localhost:1313/tags/ciencia/</link>
-        <pubDate>Tue, 28 Oct 2025 00:00:00 +0000</pubDate>
+        <pubDate>Tue, 27 Jan 2026 00:00:00 +0000</pubDate>
         <guid>http://localhost:1313/tags/ciencia/</guid>
 
         <description></description>
@@ -27,24 +35,48 @@
     <item>
         <title>Filmes</title>
         <link>http://localhost:1313/tags/filmes/</link>
-        <pubDate>Tue, 28 Oct 2025 00:00:00 +0000</pubDate>
+        <pubDate>Tue, 27 Jan 2026 00:00:00 +0000</pubDate>
         <guid>http://localhost:1313/tags/filmes/</guid>
 
         <description></description>
 </item>
     <item>
-        <title>Filosofia</title>
-        <link>http://localhost:1313/tags/filosofia/</link>
-        <pubDate>Thu, 23 Oct 2025 00:00:00 +0000</pubDate>
-        <guid>http://localhost:1313/tags/filosofia/</guid>
+        <title>Quadrinhos</title>
+        <link>http://localhost:1313/tags/quadrinhos/</link>
+        <pubDate>Tue, 20 Jan 2026 00:00:00 +0000</pubDate>
+        <guid>http://localhost:1313/tags/quadrinhos/</guid>
+
+        <description></description>
+</item>
+    <item>
+        <title>Sabedoria</title>
+        <link>http://localhost:1313/tags/sabedoria/</link>
+        <pubDate>Tue, 23 Dec 2025 00:00:00 +0000</pubDate>
+        <guid>http://localhost:1313/tags/sabedoria/</guid>
 
         <description></description>
 </item>
     <item>
         <title>Series</title>
         <link>http://localhost:1313/tags/series/</link>
-        <pubDate>Thu, 23 Oct 2025 00:00:00 +0000</pubDate>
+        <pubDate>Thu, 20 Nov 2025 00:00:00 +0000</pubDate>
         <guid>http://localhost:1313/tags/series/</guid>
+
+        <description></description>
+</item>
+    <item>
+        <title>Harry-Potter</title>
+        <link>http://localhost:1313/tags/harry-potter/</link>
+        <pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate>
+        <guid>http://localhost:1313/tags/harry-potter/</guid>
+
+        <description></description>
+</item>
+    <item>
+        <title>Star Wars</title>
+        <link>http://localhost:1313/tags/star-wars/</link>
+        <pubDate>Wed, 12 Nov 2025 00:00:00 +0000</pubDate>
+        <guid>http://localhost:1313/tags/star-wars/</guid>
 
         <description></description>
 </item>
@@ -73,22 +105,6 @@
         <description></description>
 </item>
     <item>
-        <title>Sabedoria</title>
-        <link>http://localhost:1313/tags/sabedoria/</link>
-        <pubDate>Sat, 04 Oct 2025 00:00:00 +0000</pubDate>
-        <guid>http://localhost:1313/tags/sabedoria/</guid>
-
-        <description></description>
-</item>
-    <item>
-        <title>Star Wars</title>
-        <link>http://localhost:1313/tags/star-wars/</link>
-        <pubDate>Thu, 02 Oct 2025 00:00:00 +0000</pubDate>
-        <guid>http://localhost:1313/tags/star-wars/</guid>
-
-        <description></description>
-</item>
-    <item>
         <title>Marvel</title>
         <link>http://localhost:1313/tags/marvel/</link>
         <pubDate>Sat, 27 Sep 2025 00:00:00 +0000</pubDate>
@@ -109,22 +125,6 @@
         <link>http://localhost:1313/tags/dc/</link>
         <pubDate>Sat, 13 Sep 2025 00:00:00 +0000</pubDate>
         <guid>http://localhost:1313/tags/dc/</guid>
-
-        <description></description>
-</item>
-    <item>
-        <title>Quadrinhos</title>
-        <link>http://localhost:1313/tags/quadrinhos/</link>
-        <pubDate>Sat, 06 Sep 2025 00:00:00 +0000</pubDate>
-        <guid>http://localhost:1313/tags/quadrinhos/</guid>
-
-        <description></description>
-</item>
-    <item>
-        <title>Harry-Potter</title>
-        <link>http://localhost:1313/tags/harry-potter/</link>
-        <pubDate>Sat, 30 Aug 2025 00:00:00 +0000</pubDate>
-        <guid>http://localhost:1313/tags/harry-potter/</guid>
 
         <description></description>
 </item>

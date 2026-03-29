@@ -50,6 +50,8 @@ As aventuras internacionais da Lara Croft envolvem passagens caras, logística c
 
 Então, em média, cada aventura da Lara custaria algo em torno de **R$ 100 mil a R$ 150 mil**. E isso em uma missão curta, sem muitos contratempos. Imagina quando tem helicóptero explodindo?
 
+**+ Leia mais:** [Quanto custa ser o Batman?](/quanto-custa-ser-o-batman/)
+
 ## Equipamentos de ponta dignos de espiã
 
 ![lara-croft-ana](lara-croft-ana.webp)
