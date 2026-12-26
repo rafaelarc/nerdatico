@@ -1,7 +1,7 @@
 ---
 title: "Psicologia dos jogos de mundo aberto: por que o cérebro ama o caos controlado de GTA?"
 date: 2026-12-31
-tags: ["ciencia", "gaming"]
+tags: ["psicologia", "gaming"]
 image: "vice-city-marina-gta-vi.webp"
 slug: "psicologia-jogos-mundo-aberto-gta"
 keywords: ["psicologia jogos mundo aberto GTA", "psicologia dos games", "jogos de mundo aberto", "Teoria da Autodeterminação", "cozy games"]
