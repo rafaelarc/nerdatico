@@ -1,0 +1,6 @@
+{{ with .Site.Params.googleSearch }}
+<div id="site-search-results" class="site-cse-results">
+  <script async src="https://cse.google.com/cse.js?cx={{ . }}"></script>
+  <gcse:searchresults-only></gcse:searchresults-only>
+</div>
+{{ end }}

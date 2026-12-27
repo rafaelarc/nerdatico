@@ -13,6 +13,7 @@
     {{- block "main" . }}{{- end }}
     </div>
     {{- partial "footer.html" . -}}
+    {{- partial "google-cse.html" . -}}
     {{ $bootstrap_js := resources.Get "bootstrap-5.0.0/dist/js/bootstrap.bundle.min.js" }}
     {{ $js := resources.Get "main.js" | minify }}
     {{ $bundle := slice $bootstrap_js $js | resources.Concat "bundle.js" }}
@@ -22,7 +23,10 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/cookieconsent@3/build/cookieconsent.min.css" />
     <script src="https://cdn.jsdelivr.net/npm/cookieconsent@3/build/cookieconsent.min.js"></script>
     <script>
-    window.addEventListener("load", function(){
+    window.addEventListener("load", function () {
+      if (!window.cookieconsent || typeof window.cookieconsent.initialise !== "function") {
+        return;
+      }
       window.cookieconsent.initialise({
         palette: {
           popup: { background: "#000" },
@@ -36,7 +40,7 @@
           link: "Saiba mais",
           href: "{{ "/politica-privacidade/" | relURL }}"
         }
-      })
+      });
     });
     </script>
     

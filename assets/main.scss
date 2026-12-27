@@ -109,16 +109,36 @@ $fa-font-display: swap;
     }
 }
 
-// Override Google CSE styles
+// Google CSE: some o embed branco; o modal de resultados fica livre para aparecer.
+.site-cse-results {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    min-height: 0;
+}
+
 #___gcse_0 {
-    .gsc-control-cse {
-        padding: 0 !important;
-        border: 0 !important;
-        
-        &::after {
-            content: none !important;
-        }
+  .gsc-control-cse {
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    min-height: 0 !important;
+
+    &::after {
+      content: none !important;
     }
+  }
+}
+
+// Overlay do Google (não herda regras que escondem o embed)
+.gsc-modal-background-image,
+.gsc-modal-background {
+  z-index: 1040 !important;
+}
+
+.gsc-results-wrapper-overlay {
+  z-index: 1050 !important;
 }
 
 .mermaid {

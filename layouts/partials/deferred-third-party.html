@@ -34,15 +34,6 @@
     }
     {{ end }}
 
-    {{ with .Site.Params.googleSearch }}
-    if (!document.querySelector('script[src*="cse.google.com/cse.js"]')) {
-      var cse = document.createElement("script");
-      cse.async = true;
-      cse.src = "https://cse.google.com/cse.js?cx={{ . }}";
-      document.body.appendChild(cse);
-    }
-    {{ end }}
-
     if (!document.querySelector('script[src*="OneSignalSDK.page.js"]')) {
       window.OneSignalDeferred = window.OneSignalDeferred || [];
       var oneSignal = document.createElement("script");
