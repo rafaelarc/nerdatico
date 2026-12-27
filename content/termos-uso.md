@@ -3,6 +3,7 @@ title: "Termos de Uso"
 date: 2025-04-27
 draft: false
 layout: single2
+description: "Termos de uso do site Nerdático: regras de conteúdo, comentários, propriedade intelectual e responsabilidades."
 ---
 
 Última atualização: **27 de agosto de 2025**

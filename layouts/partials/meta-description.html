@@ -1,0 +1,32 @@
+{{- $desc := "" -}}
+{{- $siteDesc := .Site.Params.description | default "Explorando o lado nerd da vida" -}}
+
+{{- if .IsHome -}}
+  {{- $desc = .Params.description | default $siteDesc -}}
+{{- else if and (eq .Kind "section") (eq .Section "posts") -}}
+  {{- $desc = "Todos os artigos do Nerdático: análises de cultura pop, games, filmes e séries com ciência, filosofia e humor nerd." -}}
+{{- else if eq .Kind "taxonomy" -}}
+  {{- if eq .Data.Singular "tag" -}}
+    {{- $desc = printf "Navegue por tags no %s e encontre artigos sobre cultura nerd, ciência e filosofia pop." .Site.Title -}}
+  {{- else -}}
+    {{- $desc = printf "Índice de %s no %s." .Title .Site.Title -}}
+  {{- end -}}
+{{- else if eq .Kind "term" -}}
+  {{- $desc = printf "Artigos com a tag %q no %s — curiosidades e análises nerd sobre filmes, séries, games e quadrinhos." .Title .Site.Title -}}
+{{- else if eq .Kind "section" -}}
+  {{- $desc = printf "Coluna %s no %s: artigos sobre cultura nerd com olhar científico e filosófico." .Title .Site.Title -}}
+{{- else if eq .Kind "page" -}}
+  {{- with .Params.description -}}
+    {{- $desc = . -}}
+  {{- else -}}
+    {{- $desc = .Summary | plainify | htmlUnescape | truncate 155 -}}
+  {{- end -}}
+{{- else -}}
+  {{- $desc = $siteDesc -}}
+{{- end -}}
+
+{{- $desc = $desc | strings.TrimSpace -}}
+{{- if not $desc -}}
+  {{- $desc = $siteDesc -}}
+{{- end -}}
+{{- $desc -}}

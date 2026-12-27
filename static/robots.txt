@@ -3,4 +3,4 @@ Disallow: /admin/
 Disallow: /drafts/
 Allow: /
 
-Sitemap: https://www.nerdatico.com/sitemap.xml
+Sitemap: https://nerdatico.com.br/sitemap.xml
