@@ -1,0 +1,4 @@
+{{- $paginator := .paginator -}}
+{{- if and $paginator (gt $paginator.TotalPages 1) (gt $paginator.PageNumber 1) -}}
+<p class="listing-pagination text-center text-muted">Página {{ $paginator.PageNumber }} de {{ $paginator.TotalPages }}</p>
+{{- end -}}

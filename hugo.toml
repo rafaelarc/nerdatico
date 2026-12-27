@@ -59,14 +59,19 @@ disqusShortname = ""
         weight = 2
             [[menu.main]]
                 parent = "blog"
-                name = "Posts"
+                name = "Artigos"
                 url = "/posts/"
                 weight = 1
             [[menu.main]]
                 parent = "blog"
+                name = "Colunas"
+                url = "/sections/"
+                weight = 2
+            [[menu.main]]
+                parent = "blog"
                 name = "Tags"
                 url = "/tags/"
-                weight = 2
+                weight = 3
     [[menu.main]]
         name = "Sobre"
         url = "/about/"

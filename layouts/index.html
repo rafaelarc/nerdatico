@@ -41,18 +41,10 @@
         </h2>
 
         <div class="row">
-            {{ $allPages := where .Site.Pages "Section" "sections" }}
-            {{ $contentPages_and_section := where .Site.RegularPages "Section" "sections" }}
-            {{ $contentPages := symdiff $allPages $contentPages_and_section }}
-
-            {{ $sections := where $contentPages "Title" "!=" "Sections" }}
-
-            {{ $sections := $sections.ByDate.Reverse | first 3 }}
-
-            {{ range $sections }}
-                {{ if ne .Title "Colunas" }}
-                {{ partial "suggestion-section.html" . }}
-                {{ end }}
+            {{ with .Site.GetPage "section" "sections" }}
+            {{ range .Sections.ByTitle }}
+            {{ partial "suggestion-section.html" . }}
+            {{ end }}
             {{ end }}
         </div>
 

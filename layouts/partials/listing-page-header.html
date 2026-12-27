@@ -1,0 +1,5 @@
+<div class="col-12">
+  <h1 class="section-title">{{ partial "page-h1.html" . }}</h1>
+  {{ partial "listing-pagination-label.html" (dict "paginator" (.Store.Get "paginator")) }}
+  {{ partial "listing-intro.html" . }}
+</div>

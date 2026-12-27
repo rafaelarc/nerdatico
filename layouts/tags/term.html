@@ -1,0 +1,24 @@
+{{ define "pagination" }}
+  {{ .Store.Set "paginator" (.Paginate (.Pages.ByDate.Reverse) 9) }}
+{{ end }}
+
+{{ define "main" }}
+
+<main class="bg-offwhite">
+    <div class="container-md">
+        <div class="row">
+            {{ partial "listing-page-header.html" . }}
+
+            {{ $paginator := .Store.Get "paginator" }}
+            {{ range $paginator.Pages }}
+            {{ partial "suggestion.html" . }}
+            {{ end }}
+
+            <div class="text-center">
+                {{- template "_internal/pagination.html" . -}}
+            </div>
+        </div>
+    </div>
+</main>
+
+{{ end }}

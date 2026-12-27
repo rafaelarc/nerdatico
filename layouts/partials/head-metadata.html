@@ -1,11 +1,5 @@
 {{- $canonical := partial "canonical-url.html" . -}}
-<title>
-    {{ if .IsHome }}
-        {{ .Site.Title }} | Explorando o lado nerd da vida
-    {{ else }}
-        {{ .Title }} | {{ .Site.Title }}
-    {{ end }}
-</title>
+<title>{{ partial "page-title.html" . }}</title>
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">

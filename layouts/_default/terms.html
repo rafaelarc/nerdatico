@@ -5,12 +5,11 @@
         <div class="row">
             <div class="col-lg-8 offset-lg-2">
 
-                <h1 class="section-title">
-                    {{ .Title }}
-                </h1>
+                <h1 class="section-title">{{ partial "page-h1.html" . }}</h1>
+                {{ partial "listing-intro.html" . }}
 
                 {{ $letters := split "abcdefghijklmnopqrstuvwxyz" "" }}
-                {{ $names := slice }} <!-- name -> URL, Count -->
+                {{ $names := slice }}
                 {{ $url := slice }}
                 {{ $count := slice }}
 
@@ -30,12 +29,17 @@
                     {{ end }}
 
                     {{ if $has_letter }}
-                        <h3 style="text-transform: uppercase;"> {{ $l }} </h3>
+                        <h2 class="h3 tags-alpha-heading">{{ $l }}</h2>
                         <div class="tags mb-3">
                         {{ range $i, $name := $names }}
                             {{ if hasPrefix $name $l }}
+                                {{- $slug := $name | urlize -}}
+                                {{- $label := $name -}}
+                                {{- with index site.Data.tag_seo $slug -}}
+                                  {{- $label = .h1 -}}
+                                {{- end -}}
                                 <a href="{{ index $url $i }}" class="tag bg-dark">
-                                    {{ replace $name "-" " " }} 
+                                    {{ $label }}
                                     <sup>({{ index $count $i }})</sup>
                                 </a>
                             {{ end }}
