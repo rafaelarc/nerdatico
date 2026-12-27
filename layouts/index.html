@@ -41,10 +41,10 @@
         </h2>
 
         <div class="row">
-            {{ $columns := partial "section-column-pages.html" . }}
-
-            {{ range $columns.ByTitle }}
+            {{ with .Site.GetPage "section" "sections" }}
+            {{ range .Sections.ByTitle }}
             {{ partial "suggestion-section.html" . }}
+            {{ end }}
             {{ end }}
         </div>
 

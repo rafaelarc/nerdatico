@@ -1,6 +1,5 @@
 {{ define "pagination" }}
-  {{ $columns := partial "section-column-pages.html" . }}
-  {{ .Store.Set "paginator" (.Paginate ($columns.ByTitle) 9) }}
+  {{ .Store.Set "paginator" (.Paginate (.Pages.ByTitle) 9) }}
 {{ end }}
 
 {{ define "main" }}

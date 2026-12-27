@@ -1,5 +1,5 @@
 {{ define "pagination" }}
-  {{ .Store.Set "paginator" (.Paginate (.Pages.ByDate.Reverse) 9) }}
+  {{ .Store.Set "paginator" (.Paginate (.RegularPages.ByDate.Reverse) 9) }}
 {{ end }}
 
 {{ define "main" }}
