@@ -44,9 +44,11 @@
                             {{ $image := $.Page.Resources.GetMatch . }}
                             {{ $sm := $image.Resize "640x webp q80" }}
                             {{ $lg := $image.Resize "1280x webp q85" }}
+                            {{ $smURL := partial "resource-url.html" $sm }}
+                            {{ $lgURL := partial "resource-url.html" $lg }}
                             <img id="cover-image"
-                                src="{{ $lg.RelPermalink }}"
-                                srcset="{{ $sm.RelPermalink }} 640w, {{ $lg.RelPermalink }} 1280w"
+                                src="{{ $lgURL }}"
+                                srcset="{{ $smURL }} 640w, {{ $lgURL }} 1280w"
                                 sizes="(max-width: 768px) 100vw, 800px"
                                 width="{{ $lg.Width }}"
                                 height="{{ $lg.Height }}"

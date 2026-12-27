@@ -4,9 +4,11 @@
   {{ $alt := $.Title }}
   {{ $sm := .Fill "400x225 webp q80" }}
   {{ $md := .Fill "800x450 webp q80" }}
+  {{ $smURL := partial "resource-url.html" $sm }}
+  {{ $mdURL := partial "resource-url.html" $md }}
   <img
-    src="{{ $sm.RelPermalink }}"
-    srcset="{{ $sm.RelPermalink }} 400w, {{ $md.RelPermalink }} 800w"
+    src="{{ $smURL }}"
+    srcset="{{ $smURL }} 400w, {{ $mdURL }} 800w"
     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 400px"
     width="{{ $sm.Width }}"
     height="{{ $sm.Height }}"
