@@ -1,0 +1,16 @@
+{{- if .Params.h1 -}}
+{{ .Params.h1 }}
+{{- else if eq .Kind "term" -}}
+  {{- $slug := .Data.Term | urlize -}}
+  {{- with index site.Data.tag_seo $slug -}}
+    {{- .h1 -}}
+  {{- else -}}
+    {{- replace .Title "-" " " -}}
+  {{- end -}}
+{{- else if and (eq .Kind "section") (eq .Section "posts") -}}
+Todos os artigos
+{{- else if and (eq .Kind "section") (eq .Section "sections") (hasPrefix .RelPermalink "/sections/") (not (strings.Contains (strings.TrimPrefix "/sections/" .RelPermalink) "/")) -}}
+Colunas
+{{- else -}}
+{{ .Title }}
+{{- end -}}

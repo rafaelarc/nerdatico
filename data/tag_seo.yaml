@@ -1,0 +1,102 @@
+# SEO por tag (/tags/<slug>/). Chave = slug urlizado do termo.
+anime:
+  h1: Anime
+  seo_title: Análises de anime
+  description: "Artigos sobre anime e cultura japonesa — mitologia, ciência e reflexões nerd em obras como Cavaleiros do Zodíaco e outros clássicos."
+  intro: "Explore análises que conectam anime a mitologia, ciência e curiosidades nerd em histórias e personagens marcantes."
+
+ciencia:
+  h1: Ciência
+  seo_title: Ciência na cultura pop
+  description: "Física, biologia e lógica aplicadas a filmes, séries e games — do multiverso à Estrela da Morte, com explicações claras e humor nerd."
+  intro: "Aqui a ciência encontra a cultura pop: perguntas improváveis, cálculos divertidos e respostas baseadas no que a física (e o bom senso) permitem."
+
+dc:
+  h1: DC
+  seo_title: Universo DC nos quadrinhos e na tela
+  description: "Artigos sobre Batman, Superman, Lanterna Verde e o universo DC, com ética, ciência e filosofia por trás dos heróis e vilões."
+  intro: "Textos que examinam o universo DC com olhar crítico — de heróis e vilões a dilemas éticos e curiosidades científicas."
+
+filmes:
+  h1: Filmes
+  seo_title: Análises de filmes
+  description: "Análises de filmes de ficção, fantasia e blockbuster, com ciência, filosofia e o lado nerd das grandes produções."
+  intro: "Críticas e reflexões sobre filmes que vão de épicos de fantasia a ficção científica — sempre com uma dose de ciência e filosofia."
+
+filosofia:
+  h1: Filosofia
+  seo_title: Filosofia em filmes, séries e games
+  description: "Ética, livre arbítrio e existencialismo em universos como Sandman, Duna, X-Men e FromSoftware — filosofia aplicada à cultura pop."
+  intro: "Perguntas filosóficas escondidas em histórias que amamos: moral, poder, identidade e o sentido de existir em mundos fictícios."
+
+gaming:
+  h1: Games
+  seo_title: Análises de games
+  description: "Reflexões sobre videogames — narrativa, psicologia, física e filosofia em títulos como GTA, The Last of Us, Metal Gear e muito mais."
+  intro: "Do design à narrativa: artigos que tratam games como cultura, ciência e filosofia, não só entretenimento."
+
+harry-potter:
+  h1: Harry Potter
+  seo_title: Harry Potter sob outro ângulo
+  description: "Magia, lógica e curiosidades científicas no mundo de Harry Potter — do Chapéu Seletor à física de Hogwarts."
+  intro: "E se a magia tivesse regras? Análises nerd que brincam com a lógica, a ciência e os paradoxos do universo bruxo."
+
+marvel:
+  h1: Marvel
+  seo_title: Universo Marvel
+  description: "Artigos sobre MCU, quadrinhos e heróis Marvel — Thanos, X-Men, Capitão América e debates de ética, ciência e cultura pop."
+  intro: "Heróis, vilões e eventos do universo Marvel vistos com ciência, filosofia e o humor característico do Nerdático."
+
+nerdverso:
+  h1: Nerdverso
+  seo_title: Curiosidades do nerdverso
+  description: "Coluna geral do Nerdático: curiosidades, cultura pop e reflexões nerd que não cabem em uma única etiqueta."
+  intro: "Mistura de tudo que faz o nerd tick — cultura pop, perguntas estranhas e textos que atravessam filmes, séries e games."
+
+o-senhor-dos-aneis:
+  h1: O Senhor dos Anéis
+  seo_title: Terra-média e O Senhor dos Anéis
+  description: "Meio-ambiente, política e mitologia em Tolkien — de Mordor à lógica da Terra-média, com olhar científico e filosófico."
+  intro: "A Terra-média como laboratório de ideias: ecologia, poder, mitologia e perguntas improváveis sobre a obra de Tolkien."
+
+psicologia:
+  h1: Psicologia
+  seo_title: Psicologia em games e cultura pop
+  description: "Comportamento, cognição e saúde mental em jogos, séries e personagens — psicologia aplicada ao que assistimos e jogamos."
+  intro: "Por que nos identificamos com certos personagens? Textos que usam psicologia para entender games, séries e o cérebro nerd."
+
+quadrinhos:
+  h1: Quadrinhos
+  seo_title: Quadrinhos e HQs
+  description: "Análises de quadrinhos e graphic novels — multiverso, ética dos heróis e ciência por trás das páginas coloridas."
+  intro: "HQs além do traço: filosofia, ciência e cultura nerd nas histórias em quadrinhos que marcaram gerações."
+
+reflexao:
+  h1: Reflexão
+  seo_title: Reflexões nerd
+  description: "Textos reflexivos sobre cultura pop, hábitos e aprendizado — conexões entre o nerdício e o dia a dia."
+  intro: "Pausas para pensar: artigos que ligam cultura pop a escolhas, valores e pequenas lições para a vida real."
+
+sabedoria:
+  h1: Sabedoria
+  seo_title: Sabedoria nerd para o dia a dia
+  description: "Lições de mestres fictícios e jogos aplicadas à vida — foco, ética, stealth mode e sabedoria pop sem clichê."
+  intro: "O que Yoda, estratégias de games e heróis podem ensinar sobre trabalho, foco e convivência — com leveza."
+
+series:
+  h1: Séries
+  seo_title: Análises de séries
+  description: "Análises de séries como Stranger Things, Vikings e Game of Thrones, com ciência, filosofia e explicações sobre os personagens."
+  intro: "Séries comentadas com profundidade: enredo, personagens e as ideias de ciência e filosofia escondidas em cada temporada."
+
+star-trek:
+  h1: Star Trek
+  seo_title: Star Trek e ficção científica
+  description: "Tecnologia, utopia e ética em Star Trek — do tricorder à filosofia da Frota Estelar, com ponte para a ciência real."
+  intro: "Otimismo, tecnologia e dilemas morais: exploramos Star Trek como ficção científica que ainda inspira o mundo real."
+
+star-wars:
+  h1: Star Wars
+  seo_title: Star Wars além da Força
+  description: "Física, política e ética em Star Wars — sabres de luz, clones, Estrela da Morte e o lado nerd da galáxia muito, muito distante."
+  intro: "Da Estrela da Morte aos clones: artigos que misturam ciência, filosofia e curiosidade no universo Star Wars."

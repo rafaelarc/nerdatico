@@ -1,0 +1,12 @@
+{{- $intro := "" -}}
+{{- if .Params.listing_intro -}}
+  {{- $intro = .Params.listing_intro -}}
+{{- else if eq .Kind "term" -}}
+  {{- $slug := .Data.Term | urlize -}}
+  {{- with index site.Data.tag_seo $slug -}}
+    {{- $intro = .intro -}}
+  {{- end -}}
+{{- end -}}
+{{- with $intro -}}
+<p class="listing-intro col-lg-10 offset-lg-1">{{ . }}</p>
+{{- end -}}

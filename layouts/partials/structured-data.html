@@ -7,14 +7,9 @@
 {{- with .Site.Params.googleSearch -}}
   {{- $website = merge $website (dict "potentialAction" (dict "@type" "SearchAction" "target" (printf "https://cse.google.com/cse?cx=%s&q={search_term_string}" .) "query-input" "required name=search_term_string")) -}}
 {{- end -}}
+{{- $orgWithId := merge $org (dict "@id" (printf "%s#organization" .Site.BaseURL)) -}}
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {{ $website | jsonify }},
-    {{ merge $org (dict "@id" (printf "%s#organization" .Site.BaseURL)) | jsonify }}
-  ]
-}
+{{ dict "@context" "https://schema.org" "@graph" (slice $website $orgWithId) | jsonify | safeJS }}
 </script>
 {{- else if and .IsPage (in (slice "posts" "sections") .Section) -}}
 {{- $img := "" -}}

@@ -9,12 +9,9 @@
     <div class="container-md">
         <div class="row">
 
+            {{ partial "listing-page-header.html" . }}
+
             {{ $paginator := .Store.Get "paginator" }}
-
-            <h1 class="section-title">
-                {{ .Title }} - (Página {{ $paginator.PageNumber }}/{{ $paginator.TotalPages }})
-            </h1>
-
             {{ range $paginator.Pages }}
             {{ partial "suggestion.html" . }}
             {{ end }}

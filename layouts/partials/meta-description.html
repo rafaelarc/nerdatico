@@ -4,17 +4,24 @@
 {{- if .IsHome -}}
   {{- $desc = .Params.description | default $siteDesc -}}
 {{- else if and (eq .Kind "section") (eq .Section "posts") -}}
-  {{- $desc = "Todos os artigos do Nerdático: análises de cultura pop, games, filmes e séries com ciência, filosofia e humor nerd." -}}
+  {{- $desc = .Params.description | default "Todos os artigos do Nerdático: análises de cultura pop, games, filmes e séries com ciência, filosofia e humor nerd." -}}
+{{- else if and (eq .Kind "section") (eq .Section "sections") (hasPrefix .RelPermalink "/sections/") (not (strings.Contains (strings.TrimPrefix "/sections/" .RelPermalink) "/")) -}}
+  {{- $desc = .Params.description | default "Explore as colunas do Nerdático sobre a ciência, a filosofia e as lições de vida escondidas em filmes, séries e games." -}}
 {{- else if eq .Kind "taxonomy" -}}
   {{- if eq .Data.Singular "tag" -}}
-    {{- $desc = printf "Navegue por tags no %s e encontre artigos sobre cultura nerd, ciência e filosofia pop." .Site.Title -}}
+    {{- $desc = .Params.description | default (printf "Navegue por tags no %s e encontre artigos sobre cultura nerd, ciência e filosofia pop." .Site.Title) -}}
   {{- else -}}
     {{- $desc = printf "Índice de %s no %s." .Title .Site.Title -}}
   {{- end -}}
 {{- else if eq .Kind "term" -}}
-  {{- $desc = printf "Artigos com a tag %q no %s — curiosidades e análises nerd sobre filmes, séries, games e quadrinhos." .Title .Site.Title -}}
+  {{- $slug := .Data.Term | urlize -}}
+  {{- with index site.Data.tag_seo $slug -}}
+    {{- $desc = .description -}}
+  {{- else -}}
+    {{- $desc = printf "Artigos com a tag %q no %s — curiosidades e análises nerd sobre filmes, séries, games e quadrinhos." (partial "page-h1.html" .) .Site.Title -}}
+  {{- end -}}
 {{- else if eq .Kind "section" -}}
-  {{- $desc = printf "Coluna %s no %s: artigos sobre cultura nerd com olhar científico e filosófico." .Title .Site.Title -}}
+  {{- $desc = .Params.description | default (printf "Coluna %s no %s: artigos sobre cultura nerd com olhar científico e filosófico." .Title .Site.Title) -}}
 {{- else if eq .Kind "page" -}}
   {{- with .Params.description -}}
     {{- $desc = . -}}

@@ -1,0 +1,20 @@
+{{- $site := .Site.Title -}}
+{{- if .IsHome -}}
+Nerdático | Ciência e filosofia em filmes, séries e games
+{{- else if .Params.seo_title -}}
+{{ .Params.seo_title }} | {{ $site }}
+{{- else if eq .Kind "term" -}}
+  {{- $slug := .Data.Term | urlize -}}
+  {{- $meta := index site.Data.tag_seo $slug -}}
+  {{- if and $meta $meta.seo_title -}}
+{{ $meta.seo_title }} | {{ $site }}
+  {{- else -}}
+{{ partial "page-h1.html" . }} | {{ $site }}
+  {{- end -}}
+{{- else if and (eq .Kind "section") (eq .Section "posts") -}}
+Todos os artigos | {{ $site }}
+{{- else if and (eq .Kind "section") (eq .Section "sections") (hasPrefix .RelPermalink "/sections/") (not (strings.Contains (strings.TrimPrefix "/sections/" .RelPermalink) "/")) -}}
+Colunas de ciência, filosofia e sabedoria | {{ $site }}
+{{- else -}}
+{{ .Title }} | {{ $site }}
+{{- end -}}
