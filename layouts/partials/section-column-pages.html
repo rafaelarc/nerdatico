@@ -1,6 +1,4 @@
-{{- /* Páginas de coluna: Ciência, Filosofia, Sabedoria (subsections de content/sections/) */ -}}
 {{- $root := .Site.GetPage "section" "sections" -}}
 {{- with $root -}}
   {{- return .Sections -}}
 {{- end -}}
-{{- return slice -}}
