@@ -1,0 +1,15 @@
+footer {
+    background-color: #19191b;
+
+    p {
+        color: #a3a3a3;
+
+        a {
+            color: #c8c8c8;
+
+            &:hover {
+                color: #ffffff;
+            }
+        }
+    }
+}

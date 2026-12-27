@@ -1,14 +1,19 @@
+{{- $canonical := partial "canonical-url.html" . -}}
 <title>
     {{ if .IsHome }}
         {{ .Site.Title }} | Explorando o lado nerd da vida
     {{ else }}
-        {{ .Title | title }} | {{ .Site.Title }}
+        {{ .Title }} | {{ .Site.Title }}
     {{ end }}
 </title>
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link rel="canonical" href="{{ .Permalink }}" />
+<link rel="canonical" href="{{ $canonical }}" />
+{{- with .Store.Get "paginator" -}}
+  {{- with .Prev -}}<link rel="prev" href="{{ .URL | absURL }}" />{{ end -}}
+  {{- with .Next -}}<link rel="next" href="{{ .URL | absURL }}" />{{ end -}}
+{{- end -}}
 <link rel="icon" type="image/png" sizes="32x32" href="{{ "image/favicon-32x32.png" | relURL }}">
 <link rel="icon" type="image/png" sizes="192x192" href="{{ "image/favicon-192x192.png" | relURL }}">
 <link rel="apple-touch-icon" sizes="180x180" href="{{ "image/apple-touch-icon.png" | relURL }}">

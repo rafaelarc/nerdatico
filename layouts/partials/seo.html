@@ -3,9 +3,15 @@
 <meta name="description" content="{{ $desc }}">
 <meta property="og:description" content="{{ $desc }}" />
 
+{{- $canonical := partial "canonical-url.html" . -}}
+{{- $ogImage := "" -}}
 {{- if .IsHome -}}
-  {{- if (fileExists "static/image/cover.png") -}}
-  <meta property="og:image" content="{{ "image/cover.png" | absURL }}" />
+  {{- if (fileExists "static/image/og-cover.png") -}}
+    {{- $ogImage = "image/og-cover.png" | absURL -}}
+  {{- else if (fileExists "static/image/cover.png") -}}
+    {{- $ogImage = "image/cover.png" | absURL -}}
+  {{- else if (fileExists "static/image/favicon-192x192.png") -}}
+    {{- $ogImage = "image/favicon-192x192.png" | absURL -}}
   {{- end -}}
 {{- else if .Params.image -}}
   {{- $imageLink := "" -}}
@@ -17,15 +23,21 @@
     {{- $imageLink = .Params.image -}}
   {{- end -}}
   {{- with $imageLink -}}
-  <meta property="og:image" content="{{ . }}" />
+    {{- $ogImage = . -}}
   {{- end -}}
+{{- else if (fileExists "static/image/og-cover.png") -}}
+  {{- $ogImage = "image/og-cover.png" | absURL -}}
 {{- else if (fileExists "static/image/cover.png") -}}
-  <meta property="og:image" content="{{ "image/cover.png" | absURL }}" />
+  {{- $ogImage = "image/cover.png" | absURL -}}
+{{- end -}}
+{{- with $ogImage -}}
+<meta property="og:image" content="{{ . }}" />
+<meta name="twitter:image" content="{{ . }}" />
 {{- end -}}
 
 <meta property="og:title" content="{{ .Title }}" />
 <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}" />
-<meta property="og:url" content="{{ .Permalink }}" />
+<meta property="og:url" content="{{ $canonical }}" />
 
 {{- if .IsPage -}}
 {{- $iso8601 := "2006-01-02T15:04:05-07:00" -}}

@@ -1,0 +1,47 @@
+<div id="social-media-share">
+	<p><i>Compartilhar é se importar!</i></p>
+	
+	<div class="share-buttons">
+	    <a  href="https://www.facebook.com/sharer/sharer.php?u={{ .Permalink }}"
+	        onclick="socialMediaPopUp(this.href, '', 500, 500); return false;"
+	        title="Compartilhar no Facebook. Abre em nova janela.">
+	        <img src={{ "icons/48px/facebook.png" | relURL }} alt="Compartilhar no Facebook">
+	    </a>
+
+	    <a  href="https://twitter.com/intent/tweet?text={{ .Title }}&url={{ .Permalink }}"
+	        onclick="socialMediaPopUp(this.href, '', 500, 500); return false;"
+	        title="Compartilhar no X. Abre em nova janela." >
+	        <img src={{ "icons/48px/x.png" | relURL }} alt="Compartilhar no X">
+	    </a>
+
+		<a  href="http://www.reddit.com/submit?url={{ .Permalink }}"
+	        onclick="socialMediaPopUp(this.href, '', 900, 500); return false;"
+	        title="Compartilhar no Reddit. Abre em nova janela." >
+	        <img src={{ "icons/48px/reddit.png" | relURL }} alt="Compartilhar no Reddit">
+	    </a>
+
+	    <a  href="http://pinterest.com/pin/create/button/{{ .Permalink }}"
+	        onclick="socialMediaPopUp(this.href, '', 900, 500); return false;"
+	        title="Compartilhar no Pinterest. Abre em nova janela." >
+	        <img src={{ "icons/48px/pinterest.png" | relURL }} alt="Compartilhar no Pinterest">
+	    </a>
+
+	    <a  href="https://www.tumblr.com/widgets/share/tool?canonicalUrl={{ .Permalink }}"
+	        onclick="socialMediaPopUp(this.href, '', 900, 500); return false;"
+	        title="Compartilhar no Tumblr. Abre em nova janela." >
+	        <img src={{ "icons/48px/tumblr.png" | relURL }} alt="Compartilhar no Tumblr">
+	    </a>
+
+		<a  href="https://www.linkedin.com/shareArticle?mini=true&url={{ .Permalink }}
+			&title={{ .Title }}&summary={{ .Summary }}&source={{ $.Site.BaseURL }}"
+	        onclick="socialMediaPopUp(this.href, '', 900, 500); return false;"
+	        title="Compartilhar no LinkedIn. Abre em nova janela." >
+	        <img src={{ "icons/48px/linkedin.png" | relURL }} alt="Compartilhar no LinkedIn">
+	    </a>
+
+	    <a  href="mailto:?subject={{ .Title }}&amp;body=Confira este artigo: {{ .Permalink }}"
+	        title="Compartilhar por e-mail." >
+	        <img src={{ "icons/48px/email.png" | relURL }} alt="Compartilhar por e-mail">
+	    </a>
+	</div>
+</div>

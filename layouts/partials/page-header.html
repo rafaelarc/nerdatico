@@ -8,23 +8,26 @@
         </div>
 
         <div class="ra-toggler col-3 col-sm-4 d-block d-sm-none">
-          <button class="bg-dark" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-            <i class="fas fa-bars"></i>
+          <button class="bg-dark" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-label="Abrir ou fechar o menu" aria-controls="navbarNav" aria-expanded="false">
+            <i class="fas fa-bars" aria-hidden="true"></i>
           </button>
         </div>
 
         <div class="col-6 col-sm-4">
-          <h2 class="title"><a href="{{ "/" | relURL }}">{{ .Site.Title }}</a></h2>
+          <p class="title site-title"><a href="{{ "/" | relURL }}">{{ .Site.Title }}</a></p>
         </div>
 
-        {{ if .Site.Params.GoogleSearch }}
+        {{ if .Site.Params.googleSearch }}
         <div class="col-3 col-sm-4">
           <div class="col col-md-8 offset-md-4 d-none d-sm-block">
             <form id="cse-search-box-form-id" class="input-group search-bar" onsubmit="return executeQuery('lg');"
-              role="search">
-              <input id="cse-search-input-box-id" type="text" class="form-control" placeholder="Search">
-              <button class="btn" type="submit">
-                <i class="fa fa-search"></i>
+              role="search" aria-label="Busca no site">
+              <label class="visually-hidden" for="cse-search-input-box-id">Buscar no site</label>
+              <input id="cse-search-input-box-id" name="q" type="search" class="form-control" placeholder="Buscar"
+                autocomplete="off">
+              <button class="btn" type="submit" aria-label="Buscar">
+                <i class="fa fa-search" aria-hidden="true"></i>
               </button>
             </form>
           </div>
@@ -36,7 +39,7 @@
   </div>
 
   <div class="container-md">
-    <nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+    <nav class="navbar navbar-expand-sm navbar-dark bg-dark" aria-label="Menu principal">
       <div class="collapse navbar-collapse" id="navbarNav">
         <ul class="navbar-nav mx-auto">
 
@@ -49,7 +52,8 @@
           {{ range .Site.Menus.main }}
           {{ if .HasChildren }}
           <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
               {{ .Name }}
             </a>
             <div class="dropdown-menu">
@@ -78,12 +82,14 @@
           {{ end }}
         </ul>
 
-        {{ if .Site.Params.GoogleSearch }}
+        {{ if .Site.Params.googleSearch }}
         <form id="cse-search-box-form-id2" class="d-flex search-bar d-block d-sm-none"
-          onsubmit="return executeQuery('xs');" role="search">
-          <input id="cse-search-input-box-id2" type="text" class="form-control" placeholder="Search">
-          <button class="btn" type="submit">
-            <i class="fa fa-search"></i>
+          onsubmit="return executeQuery('xs');" role="search" aria-label="Busca no site">
+          <label class="visually-hidden" for="cse-search-input-box-id2">Buscar no site</label>
+          <input id="cse-search-input-box-id2" name="q" type="search" class="form-control" placeholder="Buscar"
+            autocomplete="off">
+          <button class="btn" type="submit" aria-label="Buscar">
+            <i class="fa fa-search" aria-hidden="true"></i>
           </button>
         </form>
         {{ end }}
