@@ -5,7 +5,7 @@ draft: false
 layout: single2
 ---
 
-Última atualização: **1º de maio de 2025**
+Última atualização: **27 de dezembro de 2025**
 
 ## 1. Informações Gerais
 
@@ -37,25 +37,7 @@ Esses dados são usados apenas para análise de tráfego e melhorias no conteúd
 
 ---
 
-## 3. Comentários via Disqus
-
-Utilizamos o **Disqus** para o sistema de comentários. Ao comentar, você poderá precisar criar uma conta no Disqus ou usar uma conta existente (como Google, Facebook, etc.).
-
-O Disqus coleta e processa dados conforme sua própria política de privacidade:  
-[https://help.disqus.com/en/articles/7943947-politica-de-privacidade-do-disqus](https://help.disqus.com/en/articles/7943947-politica-de-privacidade-do-disqus)
-
-Esses dados podem incluir:
-
-- Nome e e-mail (se fornecidos)  
-- Endereço IP  
-- Navegador e dispositivo  
-- Comentários publicados  
-
-O Nerdático **não armazena diretamente essas informações** nem as utiliza para outros fins.
-
----
-
-## 4. Cookies
+## 3. Cookies
 
 Este site utiliza **cookies** — pequenos arquivos armazenados no seu navegador — para melhorar sua experiência de navegação e entender o comportamento dos visitantes.
 
@@ -63,13 +45,13 @@ Você pode desativar o uso de cookies nas configurações do seu navegador. No e
 
 ---
 
-## 5. Links para Outros Sites
+## 4. Links para Outros Sites
 
 Alguns artigos podem conter links para sites de terceiros. Não somos responsáveis pelo conteúdo ou pelas práticas de privacidade desses sites. Recomendamos que você leia as políticas de privacidade de cada site visitado.
 
 ---
 
-## 6. Seus Direitos
+## 5. Seus Direitos
 
 De acordo com a **Lei Geral de Proteção de Dados (LGPD)**, você tem o direito de:
 
@@ -82,7 +64,7 @@ Se quiser exercer qualquer desses direitos, entre em contato através do e-mail:
 
 ---
 
-## 7. Alterações nesta Política
+## 6. Alterações nesta Política
 
 Esta Política pode ser atualizada a qualquer momento, sem aviso prévio. Recomendamos que você a revise periodicamente.
 
