@@ -1,10 +1,15 @@
+{{ define "pagination" }}
+  {{ $pages := where .Site.RegularPages.ByDate.Reverse ".Section" "in" (slice "posts" "sections") }}
+  {{ .Store.Set "paginator" (.Paginate $pages 9) }}
+{{ end }}
+
 {{ define "main" }}
 
 <main class="bg-offwhite">
     <div class="container-md">
         <div class="row">
 
-            {{ $paginator := .Paginate (where .Site.RegularPages.ByDate.Reverse ".Section" "in" (slice "posts" "sections")) 9 }}
+            {{ $paginator := .Store.Get "paginator" }}
 
             <h1 class="section-title">
                 {{ .Title }} - (Página {{ $paginator.PageNumber }}/{{ $paginator.TotalPages }})

@@ -114,6 +114,23 @@ $fa-font-display: swap;
     text-align: center;
 }
 
+.skip-link {
+    position: fixed;
+    top: 0.5rem;
+    left: 0.5rem;
+    z-index: 1100;
+    padding: 0.5rem 1rem;
+    background: #f1d600;
+    color: #151515;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 0.25rem;
+}
+
+.site-title {
+    margin-bottom: 0;
+}
+
 main {
     min-height: 70vh;
 }

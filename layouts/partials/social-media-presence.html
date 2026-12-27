@@ -1,0 +1,51 @@
+<ul>
+    {{ with .Site.Params.Facebook }}
+    <li>
+        <a href="{{ . }}" target="_blank" rel="noopener noreferrer" aria-label="Facebook do Nerdático (abre em nova janela)">
+            <i class="fab fa-facebook" aria-hidden="true"></i></a>
+    </li>
+    {{ end }}
+
+    {{ with .Site.Params.Twitter }}
+    <li>
+        <a href="{{ . }}" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter) do Nerdático (abre em nova janela)">
+            <i class="fab fa-twitter" aria-hidden="true"></i></a>
+    </li>
+    {{ end }}
+
+    {{ with .Site.Params.Youtube }}
+    <li>
+        <a href="{{ . }}" target="_blank" rel="noopener noreferrer" aria-label="YouTube do Nerdático (abre em nova janela)">
+            <i class="fab fa-youtube" aria-hidden="true"></i></a>
+    </li>
+    {{ end }}
+
+    {{ with .Site.Params.Instagram }}
+    <li>
+        <a href="{{ . }}" target="_blank" rel="noopener noreferrer" aria-label="Instagram do Nerdático (abre em nova janela)">
+            <i class="fab fa-instagram" aria-hidden="true"></i></a>
+    </li>
+    {{ end }}
+
+    {{ with .Site.Params.Github }}
+    <li>
+        <a href="{{ . }}" target="_blank" rel="noopener noreferrer" aria-label="GitHub do Nerdático (abre em nova janela)">
+            <i class="fab fa-github" aria-hidden="true"></i></a>
+    </li>
+    {{ end }}
+
+    {{ with .Site.Params.Pinterest }}
+    <li>
+        <a href="{{ . }}" target="_blank" rel="noopener noreferrer" aria-label="Pinterest do Nerdático (abre em nova janela)">
+            <i class="fab fa-pinterest" aria-hidden="true"></i></a>
+    </li>
+    {{ end }}
+
+    {{ with .Site.Params.Linkedin }}
+    <li>
+        <a href="{{ . }}" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn do Nerdático (abre em nova janela)">
+            <i class="fab fa-linkedin" aria-hidden="true"></i></a>
+    </li>
+    {{ end }}
+
+</ul>
