@@ -1,5 +1,6 @@
-{{- $allPages := where .Site.Pages "Section" "sections" -}}
-{{- $regular := where .Site.RegularPages "Section" "sections" -}}
-{{- $columns := symdiff $allPages $regular -}}
-{{- $columns = where $columns "Title" "!=" "Colunas" -}}
-{{- return $columns -}}
+{{- /* Páginas de coluna: Ciência, Filosofia, Sabedoria (subsections de content/sections/) */ -}}
+{{- $root := .Site.GetPage "section" "sections" -}}
+{{- with $root -}}
+  {{- return .Sections -}}
+{{- end -}}
+{{- return slice -}}
