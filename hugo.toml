@@ -1,11 +1,16 @@
 baseURL = "https://nerdatico.com.br/"
 canonifyURLs=true
 pluralizeListTitles = false
+
 summaryLength   = 25
 
 theme           = "BlogRa"
 languageCode    = "pt-br"
 title           = "Nerdático"
+
+# Somente tags no conteúdo (sem taxonomia categories do Hugo).
+[taxonomies]
+tag = "tags"
 
 [permalinks]
 posts = "/:slug/"
@@ -101,7 +106,3 @@ weight = 100
 [[related.indices]]
 name = "tags"
 weight = 80
-
-[[related.indices]]
-name = "categories"
-weight = 60

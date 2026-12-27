@@ -1,4 +1,10 @@
-<a href="{{ .Destination | safeURL }}" 
+{{- $dest := .Destination | safeURL -}}
+{{- if and (not (hasPrefix $dest "http")) (not (hasPrefix $dest "//")) (not (hasPrefix $dest "mailto:")) (not (hasPrefix $dest "#")) (not (strings.Contains $dest ".")) (ne $dest "/") -}}
+  {{- if not (hasSuffix $dest "/") -}}
+    {{- $dest = printf "%s/" $dest -}}
+  {{- end -}}
+{{- end -}}
+<a href="{{ $dest }}"
    {{ if strings.HasPrefix .Destination "http" }} target="_blank" rel="noopener" {{ end }}>
   {{ .Text | safeHTML }}
 </a>
