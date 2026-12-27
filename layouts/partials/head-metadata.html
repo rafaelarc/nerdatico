@@ -26,20 +26,10 @@
 {{ $bootstrap_js := resources.Get "bootstrap-5.0.0/dist/js/bootstrap.bundle.min.js" }}
 {{ $js := resources.Get "main.js" | minify }}
 {{ $bundle := slice $bootstrap_js $js | resources.Concat "bundle.js" }}
-<script src="{{ $bundle.RelPermalink }}"></script>
+<script src="{{ $bundle.RelPermalink }}" defer></script>
 
 <!-- EXTERNAL THINGS -->
 <!-- Google search is in FOOTER -->
-
-<!-- Google adsense -->
-{{ if .Site.Params.adsense }}
-<script data-ad-client="{{ .Site.Params.adsense }}" async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
-{{ end }}
-
-<!-- Google Analytics -->
-{{ if not hugo.IsServer }}
-    {{ partial "googleAnalytics.html" . }}
-{{ end }}
 
 <!-- Katex math equations -->
 {{ if or .Params.math .Site.Params.math }}
@@ -50,13 +40,3 @@
 {{ if or .Params.mermaid .Site.Params.mermaid }}
 {{ partial "mermaid.html" . }}
 {{ end }}
-
-<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
-<script>
-  window.OneSignalDeferred = window.OneSignalDeferred || [];
-  OneSignalDeferred.push(async function(OneSignal) {
-    await OneSignal.init({
-      appId: "432453af-c920-4853-beea-91461d532916",
-    });
-  });
-</script>

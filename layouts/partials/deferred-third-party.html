@@ -1,0 +1,49 @@
+{{/* Load non-critical third-party scripts after first paint. */}}
+<script>
+(function () {
+  function onIdle(fn) {
+    if ("requestIdleCallback" in window) {
+      requestIdleCallback(fn, { timeout: 3500 });
+    } else {
+      window.addEventListener("load", fn, { once: true });
+    }
+  }
+
+  onIdle(function () {
+    {{ if .Site.Params.adsense }}
+    if (!document.querySelector('script[data-ad-client]')) {
+      var ads = document.createElement("script");
+      ads.async = true;
+      ads.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js";
+      ads.setAttribute("data-ad-client", "{{ .Site.Params.adsense }}");
+      document.head.appendChild(ads);
+    }
+    {{ end }}
+
+    {{ if and (not hugo.IsServer) .Site.Params.googleAnalytics }}
+    if (!document.querySelector('script[src*="googletagmanager.com/gtag/js"]')) {
+      var gtagScript = document.createElement("script");
+      gtagScript.async = true;
+      gtagScript.src = "https://www.googletagmanager.com/gtag/js?id={{ .Site.Params.googleAnalytics }}";
+      document.head.appendChild(gtagScript);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      window.gtag = gtag;
+      gtag("js", new Date());
+      gtag("config", "{{ .Site.Params.googleAnalytics }}");
+    }
+    {{ end }}
+
+    if (!document.querySelector('script[src*="OneSignalSDK.page.js"]')) {
+      window.OneSignalDeferred = window.OneSignalDeferred || [];
+      var oneSignal = document.createElement("script");
+      oneSignal.src = "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";
+      oneSignal.defer = true;
+      document.head.appendChild(oneSignal);
+      OneSignalDeferred.push(async function (OneSignal) {
+        await OneSignal.init({ appId: "432453af-c920-4853-beea-91461d532916" });
+      });
+    }
+  });
+})();
+</script>
