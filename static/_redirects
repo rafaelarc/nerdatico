@@ -1,0 +1,4 @@
+# Taxonomia categories removida; mesmas etiquetas em /tags/
+/categories/rss.xml   /tags/rss.xml   301
+/categories/*         /tags/:splat    301
+/categories/          /tags/          301
