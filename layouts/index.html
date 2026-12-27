@@ -41,7 +41,8 @@
         </h2>
 
         <div class="row">
-            {{ $sections := partial "section-column-pages.html" . | collections.ByDate.Reverse | first 3 }}
+            {{ $columns := partial "section-column-pages.html" . }}
+            {{ $sections := $columns.ByDate.Reverse | first 3 }}
 
             {{ range $sections }}
             {{ partial "suggestion-section.html" . }}
