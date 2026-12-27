@@ -1,6 +1,7 @@
 ---
 title: Contato
 layout: single2
+description: "Fale com o Nerdático: parcerias, imprensa, sugestões de pauta e dúvidas sobre o blog."
 ---
 
 Quer entrar em contato com a gente?

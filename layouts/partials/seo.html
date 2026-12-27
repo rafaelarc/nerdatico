@@ -1,0 +1,41 @@
+{{- $desc := partial "meta-description.html" . -}}
+
+<meta name="description" content="{{ $desc }}">
+<meta property="og:description" content="{{ $desc }}" />
+
+{{- if .IsHome -}}
+  {{- if (fileExists "static/image/cover.png") -}}
+  <meta property="og:image" content="{{ "image/cover.png" | absURL }}" />
+  {{- end -}}
+{{- else if .Params.image -}}
+  {{- $imageLink := "" -}}
+  {{- if not (or (hasPrefix .Params.image "http://") (hasPrefix .Params.image "https://")) -}}
+    {{- with .Resources.GetMatch .Params.image -}}
+      {{- $imageLink = .Permalink -}}
+    {{- end -}}
+  {{- else -}}
+    {{- $imageLink = .Params.image -}}
+  {{- end -}}
+  {{- with $imageLink -}}
+  <meta property="og:image" content="{{ . }}" />
+  {{- end -}}
+{{- else if (fileExists "static/image/cover.png") -}}
+  <meta property="og:image" content="{{ "image/cover.png" | absURL }}" />
+{{- end -}}
+
+<meta property="og:title" content="{{ .Title }}" />
+<meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}" />
+<meta property="og:url" content="{{ .Permalink }}" />
+
+{{- if .IsPage -}}
+{{- $iso8601 := "2006-01-02T15:04:05-07:00" -}}
+<meta property="article:section" content="{{ .Section }}" />
+{{ with .PublishDate }}<meta property="article:published_time" {{ .Format $iso8601 | printf "content=%q" | safeHTMLAttr }} />{{ end }}
+{{ with .Lastmod }}<meta property="article:modified_time" {{ .Format $iso8601 | printf "content=%q" | safeHTMLAttr }} />{{ end }}
+{{- end -}}
+
+{{- with .Params.locale }}<meta property="og:locale" content="{{ . }}" />{{ end }}
+{{- with .Site.Params.title }}<meta property="og:site_name" content="{{ . }}" />{{ end }}
+
+{{ template "_internal/twitter_cards.html" . }}
+{{ partial "structured-data.html" . }}

@@ -15,9 +15,13 @@ $pagination-active-bg:              rgb(60, 60, 60);
 @import "bootstrap.scss";
 
 $fa-font-path: "fonts/";
-@import "fontawesome-free-5.15.1-web/scss/fontawesome.scss";
+$fa-font-display: swap;
+@import "fontawesome-free-5.15.1-web/scss/variables";
+@import "fontawesome-free-5.15.1-web/scss/mixins";
+@import "fontawesome-free-5.15.1-web/scss/core";
 @import "fontawesome-free-5.15.1-web/scss/solid.scss";
 @import "fontawesome-free-5.15.1-web/scss/brands.scss";
+@import "fa-icons-subset";
 
 @font-face {
     font-family: 'AlfaSlabOne';

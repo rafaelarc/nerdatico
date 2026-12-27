@@ -3,6 +3,7 @@ title: "Política de Privacidade"
 date: 2025-05-01
 draft: false
 layout: single2
+description: "Política de privacidade do Nerdático: como tratamos dados, cookies, analytics e seus direitos pela LGPD."
 ---
 
 Última atualização: **27 de dezembro de 2025**

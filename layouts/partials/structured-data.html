@@ -1,0 +1,54 @@
+{{- $desc := partial "meta-description.html" . -}}
+{{- $logo := "image/favicon-192x192.png" | absURL -}}
+{{- $org := dict "@type" "Organization" "name" .Site.Title "url" (.Site.BaseURL | strings.TrimSuffix "/") "logo" (dict "@type" "ImageObject" "url" $logo) -}}
+
+{{- if .IsHome -}}
+{{- $website := dict "@type" "WebSite" "@id" (printf "%s#website" .Site.BaseURL) "url" .Site.BaseURL "name" .Site.Title "description" $desc "inLanguage" .Site.LanguageCode "publisher" $org -}}
+{{- with .Site.Params.googleSearch -}}
+  {{- $website = merge $website (dict "potentialAction" (dict "@type" "SearchAction" "target" (printf "https://cse.google.com/cse?cx=%s&q={search_term_string}" .) "query-input" "required name=search_term_string")) -}}
+{{- end -}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {{ $website | jsonify }},
+    {{ merge $org (dict "@id" (printf "%s#organization" .Site.BaseURL)) | jsonify }}
+  ]
+}
+</script>
+{{- else if and .IsPage (in (slice "posts" "sections") .Section) -}}
+{{- $img := "" -}}
+{{- with .Params.image -}}
+  {{- if or (hasPrefix . "http://") (hasPrefix . "https://") -}}
+    {{- $img = . -}}
+  {{- else if $.Page.Resources.GetMatch . -}}
+    {{- $img = ($.Page.Resources.GetMatch .).Permalink -}}
+  {{- end -}}
+{{- end -}}
+{{- $iso8601 := "2006-01-02T15:04:05-07:00" -}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": {{ .Permalink | jsonify }},
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": {{ .Permalink | jsonify }}
+  },
+  "headline": {{ .Title | jsonify }},
+  "description": {{ $desc | jsonify }},
+  "inLanguage": {{ .Site.LanguageCode | jsonify }},
+  "datePublished": {{ .PublishDate.Format $iso8601 | jsonify }},
+  "dateModified": {{ .Lastmod.Format $iso8601 | jsonify }},
+  "author": {
+    "@type": "Person",
+    "name": "Rafaela Carvalho"
+  },
+  "publisher": {{ $org | jsonify }}
+  {{- with $img -}}
+  ,
+  "image": [{{ . | jsonify }}]
+  {{- end -}}
+}
+</script>
+{{- end -}}

@@ -1,6 +1,7 @@
 ---
 layout: single2
 title: Sobre Nós
+description: "Conheça o Nerdático: quem somos, por que misturamos cultura pop com ciência e filosofia, e como nasceu este blog nerd."
 ---
 
 O Nerdático nasceu da colisão entre uma mente curiosa e um coração apaixonado por cultura pop. Aqui, a gente analisa e questiona, queremos entender o porquê das coisas, brincar com a lógica dos mundos e trazer um olhar científico, filosófico (e nerdamente exagerado) para tudo aquilo que amamos.
