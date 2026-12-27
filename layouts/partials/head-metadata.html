@@ -9,7 +9,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="canonical" href="{{ .Permalink }}" />
-<link rel="icon" type="image/png" href="{{ .Site.BaseURL }}image/favicon_2.png">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ "image/favicon-32x32.png" | relURL }}">
+<link rel="icon" type="image/png" sizes="192x192" href="{{ "image/favicon-192x192.png" | relURL }}">
+<link rel="apple-touch-icon" sizes="180x180" href="{{ "image/apple-touch-icon.png" | relURL }}">
 
 <!-- Meta Description -->
 <meta name="description" content="{{ with .Params.description }}{{ . }}{{ else }}Explorando o lado nerd da vida{{ end }}">
@@ -24,20 +26,10 @@
 {{ $bootstrap_js := resources.Get "bootstrap-5.0.0/dist/js/bootstrap.bundle.min.js" }}
 {{ $js := resources.Get "main.js" | minify }}
 {{ $bundle := slice $bootstrap_js $js | resources.Concat "bundle.js" }}
-<script src="{{ $bundle.RelPermalink }}"></script>
+<script src="{{ $bundle.RelPermalink }}" defer></script>
 
 <!-- EXTERNAL THINGS -->
 <!-- Google search is in FOOTER -->
-
-<!-- Google adsense -->
-{{ if .Site.Params.adsense }}
-<script data-ad-client="{{ .Site.Params.adsense }}" async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
-{{ end }}
-
-<!-- Google Analytics -->
-{{ if not hugo.IsServer }}
-    {{ partial "googleAnalytics.html" . }}
-{{ end }}
 
 <!-- Katex math equations -->
 {{ if or .Params.math .Site.Params.math }}
@@ -48,13 +40,3 @@
 {{ if or .Params.mermaid .Site.Params.mermaid }}
 {{ partial "mermaid.html" . }}
 {{ end }}
-
-<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
-<script>
-  window.OneSignalDeferred = window.OneSignalDeferred || [];
-  OneSignalDeferred.push(async function(OneSignal) {
-    await OneSignal.init({
-      appId: "432453af-c920-4853-beea-91461d532916",
-    });
-  });
-</script>

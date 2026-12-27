@@ -42,7 +42,19 @@
                     {{ else }}
                         <figure>
                             {{ $image := $.Page.Resources.GetMatch . }}
-                            <img id="cover-image" src={{ $image.RelPermalink }} alt="{{ $.Title }}">
+                            {{ $sm := $image.Resize "640x webp q80" }}
+                            {{ $lg := $image.Resize "1280x webp q85" }}
+                            {{ $smURL := partial "resource-url.html" $sm }}
+                            {{ $lgURL := partial "resource-url.html" $lg }}
+                            <img id="cover-image"
+                                src="{{ $lgURL }}"
+                                srcset="{{ $smURL }} 640w, {{ $lgURL }} 1280w"
+                                sizes="(max-width: 768px) 100vw, 800px"
+                                width="{{ $lg.Width }}"
+                                height="{{ $lg.Height }}"
+                                alt="{{ $.Title }}"
+                                fetchpriority="high"
+                                decoding="async">
                         </figure>
                     {{ end }}
                 {{ end }}

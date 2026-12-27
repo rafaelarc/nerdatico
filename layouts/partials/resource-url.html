@@ -1,0 +1,6 @@
+{{- /* Resource permalink that works on hugo server (canonifyURLs + prod baseURL). */ -}}
+{{- $u := .RelPermalink -}}
+{{- if hugo.IsServer -}}
+  {{- $u = $u | replaceRE "^https?://[^/]+" "" -}}
+{{- end -}}
+{{- $u -}}
