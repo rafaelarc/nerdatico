@@ -2,14 +2,15 @@ baseURL = "https://nerdatico.com.br/"
 canonifyURLs=true
 pluralizeListTitles = false
 
-# Somente tags no conteúdo (sem taxonomia categories do Hugo).
-[taxonomies]
-tag = "tags"
 summaryLength   = 25
 
 theme           = "BlogRa"
 languageCode    = "pt-br"
 title           = "Nerdático"
+
+# Somente tags no conteúdo (sem taxonomia categories do Hugo).
+[taxonomies]
+tag = "tags"
 
 [permalinks]
 posts = "/:slug/"
