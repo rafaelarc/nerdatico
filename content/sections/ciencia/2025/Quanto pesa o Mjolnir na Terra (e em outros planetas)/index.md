@@ -2,60 +2,117 @@
 title: "Quanto pesa o Mjolnir na Terra (e em outros planetas)?"
 date: 2025-04-29
 tags: ["ciencia", "marvel"]
-keywords: ["Mjolnir", "martelo do Thor"]
+keywords: ["quanto pesa o Mjolnir", "Mjolnir", "martelo do Thor", "peso do martelo do Thor", "gravidade", "Mjolnir na Lua", "Mjolnir em Marte", "Thor Marvel"]
 image: "mjolnir.webp"
 slug: "quanto-pesa-o-mjolnir-na-terra"
-description: "Descubra quanto pesa o Mjolnir, o martelo do Thor, na Terra, na Lua, em Júpiter e até em uma estrela de nêutrons."
+description: "Um Mjolnir hipotético de 42 kg na Terra pesaria cerca de 6,9 kgf na Lua e 99 kgf em Júpiter. Veja os cálculos e como a gravidade muda esse valor."
 ---
 
-O Mjolnir, o lendário martelo do Thor, sempre foi cercado de mistério e poder. Nos quadrinhos e nos filmes da Marvel, sua verdadeira força não está no peso, mas na dignidade de quem tenta erguê-lo. Ainda assim, a pergunta continua: quanto ele pesaria se existisse de verdade?
+O Mjolnir, o martelo de Thor nos quadrinhos e nos filmes da Marvel, sempre foi cercado de mistério e poder. A verdadeira força dele, porém, está na dignidade de quem tenta erguê-lo. Ainda assim, a dúvida continua: quanto o Mjolnir pesaria se existisse de verdade?
 
-A física nos mostra que o peso de um objeto varia conforme a gravidade do lugar onde ele está. Isso significa que o Mjolnir poderia ser pesado na Terra, leve na Lua e absurdamente esmagador em uma estrela de nêutrons.
+Se partirmos de um Mjolnir hipotético com massa de **42 kg**, ele teria um peso de **411,6 newtons na Terra**, equivalente a 42 kgf. Mantendo a mesma massa, esse peso cairia para cerca de **6,9 kgf na Lua**, ficaria em **15,9 kgf em Marte** e subiria para **99 kgf em Júpiter**. Numa estrela de nêutrons, a conta chegaria à casa dos trilhões.
 
-Neste artigo, vamos explorar quanto o martelo do Thor pesaria em diferentes cantos do universo com cálculos simples, bom humor e aquela dose de curiosidade nerd.
+Neste artigo, vamos levar o martelo do Thor para passear por diferentes cantos do universo com cálculos simples, bom humor e aquela dose de curiosidade nerd. Leve a calculadora, porque a dignidade, por enquanto, fica de fora.
 
-## Mjolnir: qual o peso do martelo do Thor?
+## Quanto pesa o Mjolnir nos quadrinhos da Marvel?
 
-Nos quadrinhos da Marvel, o Mjolnir foi forjado com um metal mágico chamado Uru, vindo do coração de uma estrela moribunda. Só por essa descrição já dá pra imaginar que ele não é leve, né? Só que os quadrinhos deixam claro uma coisa: o peso do Mjolnir não importa tanto quanto sua **"dignidade de ser erguido"**. Então mesmo que ele pese 5kg, se você não for digno, ele nem sai do chão! Mas vamos supor que ele realmente exista e seja feito de um metal denso como chumbo ou até mesmo algo inspirado na densidade de estrelas. Aí sim a brincadeira fica boa. Para esta análise, vamos assumir que o Mjolnir tem **dimensões próximas de um martelo grande e um peso base de 42kg na Terra** que é uma estimativa bastante comum feita por fãs. A partir disso, vamos brincar com a física.
+Thor e seu martelo estrearam em *Journey into Mystery* nº 83, em 1962. Nos quadrinhos da Marvel, o Mjolnir foi forjado com um metal mágico chamado Uru. Só por essa descrição já dá para imaginar que ele não é leve, né? Só que as histórias deixam claro que, para erguer o martelo, o peso importa bem menos do que a **"dignidade"** de quem tenta. Mesmo que ele tenha 5 kg, se você não for digno, ele nem sai do chão.
 
-## Como a gravidade afeta o peso do Mjolnir em diferentes planetas
+Um cartão colecionável da Marvel de 1991 atribuiu ao Mjolnir 42,3 libras, cerca de 19,2 kg. Para esta análise, vamos usar outro valor, hipotético, e imaginar um martelo com **massa de 42 kg**. A partir disso, a brincadeira fica boa.
 
-Antes de começarmos a comparar o peso do martelo em diferentes lugares, precisamos lembrar de um detalhe importante. O **peso** de um objeto depende da **gravidade do planeta ou corpo celeste onde ele está**. Enquanto a **massa** do Mjolnir é constante (sempre a mesma em qualquer lugar), o peso muda de acordo com a força gravitacional local. Em outras palavras: o martelo pode ser leve na Lua e absurdamente pesado em Júpiter e não mudou nada nele!
+## Como a gravidade afeta o peso do Mjolnir em diferentes planetas?
+
+A **massa** do Mjolnir é constante em qualquer lugar, enquanto o **peso** depende da **gravidade do planeta ou corpo celeste onde ele está**. Em outras palavras, o martelo pode ser leve na Lua e absurdamente pesado em Júpiter sem que nada mude nele. Isso também vale para você: a gente já viu [como seria a Terra com a gravidade de Namekusei](/como-seria-a-terra-com-gravidade-de-namekusei/), e a diferença é bem desconfortável.
 
 **+ Leia mais:** [A força de um sabre de luz seria possível com tecnologia atual?](/a-forca-de-um-sabre-de-luz-seria-possivel-com-tecnologia-atual/)
 
-## Fórmula rapidinha (mas sem dor de cabeça):
+### Como calcular o peso do Mjolnir?
 
-A fórmula para calcular o peso em diferentes planetas é bem simples: **Peso = Massa x Gravidade local** Lembrando que: - Massa do Mjolnir: **42kg** - Gravidade da Terra: **9,8 m/s²** (de onde tiramos esse valor base) Agora vamos à parte divertida.
+A fórmula é bem simples:
 
-### Mjolnir na Terra
+**Peso = Massa × Gravidade local**
 
-Na Terra, usando a fórmula: **Peso = 42 kg × 9,8 = 411,6 N (Newtons)** Convertendo isso para quilos-força (que é o que importa pra gente na prática, tipo quando você sobe na balança), temos: **O Mjolnir pesa aproximadamente 42 kg aqui na Terra.** Parece pesado? Imagina carregar isso por aí numa batalha com alienígenas em Nova York!
+O resultado sai em newtons (N). Para ter uma noção mais familiar, parecida com a leitura de uma balança doméstica, dividimos o resultado por 9,8 e obtemos o valor em quilogramas-força (kgf). Então, quando dizemos no dia a dia que algo "pesa 42 kg", estamos falando de aproximadamente 42 kgf.
 
-### Mjolnir na Lua
+Usando os valores de gravidade da [tabela de dados planetários da NASA](https://nssdc.gsfc.nasa.gov/planetary/factsheet/), o Mjolnir de 42 kg ficaria assim:
 
-A gravidade da Lua é só 16,5% da da Terra. Isso quer dizer que você ia se sentir meio flutuando e o martelo também. **Peso = 42 kg × 1,62 = 68 kgf (ou 68 Newtons)** Então, na Lua, o Mjolnir pesaria cerca de **6,8 kg**. Ou seja: bem mais leve! Até o estagiário dos Vingadores conseguiria levantar o martelo do Thor algo impensável na Terra.
+| Local | Gravidade (m/s²) | Peso (N) | Peso equivalente (kgf) |
+|---|---|---|---|
+| Lua | 1,6 | 67,2 N | 6,9 kgf |
+| Marte | 3,7 | 155,4 N | 15,9 kgf |
+| Terra | 9,8 | 411,6 N | 42 kgf |
+| Júpiter | 23,1 | 970,2 N | 99 kgf |
+| Estrela de nêutrons (estimativa) | 1 × 10¹² | 4,2 × 10¹³ N | 4,29 trilhões de kgf |
 
-### Mjolnir em Júpiter
+Agora vamos à parte divertida.
 
-Agora a coisa começa a pesar. A gravidade em Júpiter é **2,4 vezes maior** que a da Terra. Lá, tudo é exagerado desde as tempestades até o peso do Mjolnir! **Peso = 42 kg × 24,79 = 1041,18 N** Convertendo, temos aproximadamente **106 kg**. Em Júpiter, só o Hulk levantaria isso tranquilo. Aliás, pensou que dieta lá seria mais cruel? Vai dar 3 passos e sentir que correu uma maratona!
+## Quanto pesa o Mjolnir na Terra?
 
-### Mjolnir em uma estrela de nêutrons
+Na Terra, o Mjolnir de 42 kg tem peso de **411,6 N**, ou 42 kgf:
 
-Agora segura esse martelo que a viagem vai longe. Uma estrela de nêutrons é um dos objetos mais densos do universo. A gravidade lá é tão forte que 1 colher de chá de matéria pesaria bilhões de toneladas! Gravidade média numa estrela de nêutrons: cerca de **1 × 10¹² m/s².** Isso dá: **Peso = 42 kg × (1 × 10¹²) = 4,2 trilhões de Newtons** Em quilogramas-força? Tá sentado? **O Mjolnir pesaria cerca de 428 trilhões de quilos**. Isso mesmo, **428.000.000.000.000 kg**! Ou seja, o martelo sozinho afundaria o chão por quilômetros. E jamais poderia ser erguido por nenhuma criatura nem pelo próprio Thor. Simplesmente: game over para qualquer tentativa de levantar o Mjolnir ali.
+**Peso = 42 kg × 9,8 m/s² = 411,6 N**
 
-### E se o Mjolnir caísse no Brasil?
+Parece pesado? É quase o dobro do limite de uma mala despachada de 23 kg. Imagina carregar isso por aí numa batalha com alienígenas em Nova York!
 
-Só pra deixar a coisa mais brasileira: e se o Mjolnir caísse, digamos, no calçadão de Copacabana? Com o peso realista de 42 kg, ia parecer só uma escultura moderninha largada por algum artista de rua. Só que ninguém ia conseguir tirar do lugar. Ia virar o "ponto turístico nerd" da cidade.*   “Ei, vamo ali tentar levantar o martelo do Thor, que tá do lado do quiosque.”
-*   “Tem uma fila pra tentar! E ainda vendem água de coco do lado.”
+## Quanto pesaria o Mjolnir na Lua e em Marte?
+
+Na Lua, o martelo pesaria cerca de **6,9 kgf**, porque a gravidade lunar é de aproximadamente 16% da gravidade terrestre.
+
+**Peso = 42 kg × 1,6 m/s² = 67,2 N**
+
+**67,2 N ÷ 9,8 ≈ 6,9 kgf**
+
+Você ia se sentir meio flutuando, e o martelo também ficaria bem mais leve. Até o estagiário dos Vingadores conseguiria erguê-lo em termos de força. Só precisaria passar antes pela avaliação de dignidade.
+
+Em Marte, com gravidade de 3,7 m/s², o resultado fica no meio do caminho:
+
+**Peso = 42 kg × 3,7 m/s² = 155,4 N**
+
+**155,4 N ÷ 9,8 ≈ 15,9 kgf**
+
+Marte seria um bom destino para quem quer treinar com o Mjolnir sem exagerar na carga. Desconsiderando, claro, a falta de ar respirável e o fato de Thor não ter deixado o martelo disponível para empréstimo.
+
+## Quanto pesaria o Mjolnir em Júpiter?
+
+Em Júpiter, a gravidade informada pela NASA é de 23,1 m/s², cerca de 2,4 vezes a da Terra. Nosso Mjolnir passaria a pesar **99 kgf**.
+
+**Peso = 42 kg × 23,1 m/s² = 970,2 N**
+
+**970,2 N ÷ 9,8 = 99 kgf**
+
+Lá, tudo é exagerado, desde as tempestades até o peso do martelo. Em Júpiter, só o Hulk levantaria isso tranquilo. Aliás, pensou que a dieta lá seria mais cruel? Daria três passos e sentiria que correu uma maratona. Como Júpiter é um gigante gasoso, esse valor se refere a uma camada da atmosfera, usada como referência: não existe um chão sólido onde deixar o martelo largado.
+
+## E quanto pesaria o Mjolnir em uma estrela de nêutrons?
+
+Agora segura esse martelo que a viagem vai longe. Numa estrela de nêutrons com gravidade hipotética de **1 × 10¹² m/s²**, o Mjolnir teria peso equivalente a aproximadamente **4,29 trilhões de kgf**.
+
+Uma estrela de nêutrons é um dos objetos mais densos do universo, e a gravidade na superfície varia de uma estrela para outra. Usando essa ordem de grandeza:
+
+**Peso = 42 kg × (1 × 10¹² m/s²) = 4,2 × 10¹³ N = 42 trilhões de newtons**
+
+Em quilogramas-força? Tá sentado?
+
+**4,2 × 10¹³ ÷ 9,8 ≈ 4,29 × 10¹² kgf**, ou seja, cerca de **4.290.000.000.000 kgf**.
+
+Game over para qualquer tentativa de erguer o Mjolnir ali. Nem o próprio Thor teria uma tarde tranquila.
+
+## E se o Mjolnir caísse em Copacabana?
+
+Com seus 42 kg, o Mjolnir largado no calçadão de Copacabana pareceria só uma escultura moderninha deixada por algum artista de rua. Só que ninguém ia conseguir tirar o martelo do lugar. Ia virar o "ponto turístico nerd" da cidade.
+
+* "Ei, vamo ali tentar levantar o martelo do Thor, que tá do lado do quiosque."
+* "Tem uma fila pra tentar! E ainda vendem água de coco do lado."
+
 Certeza que ia virar meme.
 
-### Curiosidades sobre o Mjolnir: peso variável e mitologia nórdica
+## Por que nem todo mundo consegue levantar o Mjolnir?
 
-Sabia que algumas teorias afirmam que o Mjolnir tem peso variável? Isso mesmo! Ele se “autoajustaria” pra parecer mais leve na mão do Thor e superpesado na mão de quem não for digno. Além disso:*   O martelo foi inspirado no mito nórdico, onde o Mjolnir era tão poderoso que precisava de luvas especiais só pra ser usado. Na Marvel, o Feitiço de Odin é quem impede qualquer um além dos dignos de levantá-lo (não é nem o peso real, mas sim um bloqueio mágico!).
+Na Marvel, o feitiço de Odin permite que apenas quem for digno levante o Mjolnir. É um bloqueio mágico, independente do peso calculado pela física. Ter muita força não resolve o problema: em *Vingadores: Era de Ultron* (2015), vários heróis tentam erguer o martelo durante uma festa e não conseguem.
 
-### Ser digno é mais importante do que força
+Curiosamente, às vezes surge a ideia de que o martelo teria peso variável, ficando mais leve na mão de Thor e superpesado para quem não fosse digno. É uma forma popular de explicar a cena, mas as histórias tratam a restrição principalmente como um encantamento.
 
-Brincar com a física do Mjolnir é uma maneira divertida de aplicar conceitos como gravidade, massa e força de um jeito simples. Mas no fim das contas, esse martelo representa algo maior: **ser digno**, seja pra defender, proteger ou levantar uma boa ideia. Ah, e agora que você sabe quanto ele pesaria em cada canto do universo… onde você tentaria levantar o Mjolnir? Se for na Lua, talvez você tenha uma chance. **Gostou desse mergulho nerd com doses de ciência?** 
+O Mjolnir da Marvel foi inspirado no martelo de Thor da mitologia nórdica. Nessas histórias antigas, Thor usa luvas de ferro, chamadas Járngreipr, para segurar a arma. Se ficou com vontade de comparar as duas versões, a gente já imaginou [como seria se a mitologia nórdica fosse real](/e-se-a-mitologia-nordica-fosse-real/).
 
-Então compartilhe com seus amigos e continue ligado aqui no **Nerdático** para mais conteúdos que unem pop, games e muita física pop-nerd!
+Brincar com a física do Mjolnir é uma maneira divertida de aplicar conceitos como gravidade, massa e força. Depois de todas essas contas, o martelo continua representando algo maior: **ser digno**, seja para defender, proteger ou levantar uma boa ideia.
+
+Agora que você sabe quanto ele pesaria em cada canto do universo, onde você tentaria levantar o Mjolnir? Se for na Lua, talvez você tenha uma chance.
