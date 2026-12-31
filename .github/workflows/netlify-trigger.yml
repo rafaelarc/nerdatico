@@ -2,13 +2,21 @@ name: Trigger Netlify Build
 
 on:
   schedule:
-    - cron: '0 9 * * 2'  # terça-feira às 6h
-    - cron: '0 9 * * 4'  # quinta-feira às 6h
-    - cron: '0 9 * * 6'  # sábado às 6h
+    - cron: '17 9 * * 2,6'  # 06:17 BRT
+    - cron: '43 11 * * 2,6'  # 08:43 BRT, reserva
+    - cron: '23 14 * * 2,6'  # 11:23 BRT, reserva
+  workflow_dispatch:
 
 jobs:
   trigger:
     runs-on: ubuntu-latest
     steps:
       - name: Trigger Netlify build hook
-        run: curl -X POST -d '{}' https://api.netlify.com/build_hooks/681776f503b0589497098350
+        env:
+          NETLIFY_BUILD_HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
+        run: |
+          if [ -z "$NETLIFY_BUILD_HOOK" ]; then
+            echo "Erro: o secret NETLIFY_BUILD_HOOK está vazio. Configure-o em Settings > Secrets and variables > Actions."
+            exit 1
+          fi
+          curl -fsS -X POST -d '{}' "$NETLIFY_BUILD_HOOK"
