@@ -7,6 +7,7 @@ summaryLength   = 25
 theme           = "BlogRa"
 languageCode    = "pt-br"
 title           = "Nerdático"
+timeZone        = "America/Sao_Paulo"
 
 # Somente tags no conteúdo (sem taxonomia categories do Hugo).
 [taxonomies]
